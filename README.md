@@ -2,6 +2,9 @@
 
 *When error mitigation hurts a trained quantum classifier.*
 
+[Preprint](https://doi.org/10.5281/zenodo.25166618)
+
+
 Code for a small simulation study of quantum error mitigation applied to a
 trained variational quantum classifier. This repository contains code only:
 no result files, no data and no manuscript.
